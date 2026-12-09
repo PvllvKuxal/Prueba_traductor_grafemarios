@@ -1,0 +1,39 @@
+{
+  "spec_id": "GRS-ANILLO-001",
+  "graphemary": "azumchefe",
+  "units": [
+    {"input": "ch", "output": "ch", "rule_id": "AZU-001"},
+    {"input": "ll", "output": "ll", "rule_id": "AZU-001"},
+    {"input": "ü", "output": "ü", "rule_id": "AZU-001"},
+    {"input": "z", "output": "d", "rule_id": "AZU-002"},
+    {"input": "q", "output": "g", "rule_id": "AZU-003"},
+    {"input": "g", "output": "ng", "rule_id": "AZU-004"},
+    {"input": "tx", "output": "tr", "rule_id": "AZU-005"},
+    {"input": "nh", "output": "ṉ", "rule_id": "AZU-006"},
+    {"input": "lh", "output": "ḻ", "rule_id": "AZU-007"},
+    {"input": "a", "output": "a", "rule_id": "AZU-008"},
+    {"input": "e", "output": "e", "rule_id": "AZU-008"},
+    {"input": "f", "output": "f", "rule_id": "AZU-008"},
+    {"input": "i", "output": "i", "rule_id": "AZU-008"},
+    {"input": "k", "output": "k", "rule_id": "AZU-008"},
+    {"input": "l", "output": "l", "rule_id": "AZU-008"},
+    {"input": "m", "output": "m", "rule_id": "AZU-008"},
+    {"input": "n", "output": "n", "rule_id": "AZU-008"},
+    {"input": "ñ", "output": "ñ", "rule_id": "AZU-008"},
+    {"input": "o", "output": "o", "rule_id": "AZU-008"},
+    {"input": "p", "output": "p", "rule_id": "AZU-008"},
+    {"input": "r", "output": "r", "rule_id": "AZU-008"},
+    {"input": "s", "output": "s", "rule_id": "AZU-008"},
+    {"input": "u", "output": "u", "rule_id": "AZU-008"},
+    {"input": "w", "output": "w", "rule_id": "AZU-008"},
+    {"input": "y", "output": "y", "rule_id": "AZU-008"},
+    {"input": "t", "output": "t", "rule_id": "AZU-009"}
+  ],
+  "unknown_units": [
+    {"input": "sh", "rule_id": "AZU-U01", "reason": "expressive_mark_without_equivalent"},
+    {"input": "t'", "rule_id": "AZU-U02", "reason": "expressive_mark_without_equivalent"},
+    {"input": "ng", "rule_id": "AZU-U03", "reason": "hybrid_or_colliding_sequence"},
+    {"input": "tr", "rule_id": "AZU-U04", "reason": "hybrid_or_colliding_sequence"},
+    {"input": "nq", "rule_id": "AZU-U06", "reason": "hybrid_or_colliding_sequence"}
+  ]
+}

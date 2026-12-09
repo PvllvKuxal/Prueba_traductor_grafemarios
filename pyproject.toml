@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grafemarios"
+version = "0.1.0"
+description = "Motor determinista de reglas: Raguileo/Azumchefe/Unificado -> Unificado (Proyecto Anillo)"
+readme = "readme.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+grafemarios-oracle = "grafemarios.adapters.oracle_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grafemarios*"]
+
+[tool.setuptools.package-data]
+grafemarios = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
